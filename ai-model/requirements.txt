@@ -1,0 +1,6 @@
+deepface
+fastapi
+uvicorn
+python-multipart
+opencv-python
+numpy
